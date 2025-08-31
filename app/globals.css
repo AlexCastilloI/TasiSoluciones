@@ -1,0 +1,12 @@
+
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+:root { --brand-blue:#003399; --brand-wine:#800000; }
+body { @apply antialiased text-slate-800 bg-white; }
+.container { @apply max-w-7xl mx-auto px-4 sm:px-6 lg:px-8; }
+.btn { @apply inline-flex items-center justify-center rounded-2xl px-5 py-3 font-medium shadow-sm hover:shadow transition; }
+.btn-primary { @apply bg-[var(--brand-blue)] text-white; }
+.btn-ghost { @apply bg-white text-[var(--brand-blue)] ring-1 ring-[var(--brand-blue)]/15; }
+.card { @apply rounded-2xl border border-slate-200 p-6 shadow-sm hover:shadow-md transition; }
